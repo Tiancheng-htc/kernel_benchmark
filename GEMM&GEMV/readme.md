@@ -1,0 +1,1 @@
+/usr/local/cuda-12.6/bin/nvcc -o softmax_benchmark demo.cu -lcudnn -lcublas -std=c++14
